@@ -4,7 +4,7 @@
 
 **Status:** done
 **Time spent:** ~0.5 hours.
-**Project built:** [warm-up CSV/pandas script → link once pushed to GitHub]
+**Project built:** [`scripts/pandas-warm-up.py`](scripts/pandas-warm-up.py)
 
 ---
 
